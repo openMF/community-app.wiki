@@ -1,5 +1,4 @@
-User Interface Guidelines: Capitalization 
-------------------------------------------------------------
+
 <table>
   <tr>
     <th>ID</th><th>Element Type</th><th>Applied style</th><th>locale key starts with</th>
