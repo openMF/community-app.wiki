@@ -1,1 +1,1 @@
-User Interface Guidelines: Capitalization 
+[User Interface Guidelines: Capitalization](https://github.com/openMF/community-app/wiki/User-Interface-Guidelines:-Capitalization) 
