@@ -1,4 +1,3 @@
-
 <table>
   <tr>
     <th>ID</th><th>Element Type</th><th>Applied style</th><th>locale key starts with</th>
@@ -31,7 +30,9 @@
   <tr>
     <td>2</td><td>Simple text fields</td><td>Sentence style</td>
   </tr>
-</table>For "Headline style" capitalization:
+</table>
+
+For "Headline style" capitalization:
 =====================================
    * Capitalize all nouns, verbs (including is and other forms of to be), adverbs (including than and when), adjectives (including this and that), and pronouns (including its).
    * Capitalize the first and last words, regardless of their parts of speech (for example, The Text to Look For).
