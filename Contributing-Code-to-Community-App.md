@@ -32,13 +32,19 @@ Our central development branch is `develop` , which should be clean and ready fo
 
 3. **Make commit to your feature branch**- Each commit should be self-contained and have a descriptive commit message that helps other developers understand why the changes were made.
 
-* If you are sending PR then it should notify which issue you are solving. Like this `BranchName: Fix #issueno - description` 
+      * If you are sending PR then it should notify which issue you are solving. Like this `BranchName: Fix #issueno - description` 
 
-For example `Reskin: Fix#1234 - Issue Description`
+        For example `Reskin: Fix#1234 - Issue Description`
 
-* Please ensure that the code you write is well-tested.
+4.  
 
-Wait for your PR to get reviewed till then you can start working on another issue 
+   * If the PR is for solving some Issue related to UI, post 2 pictures, first picture containing the earlier          UI and the second picture containing the updated UI.
+
+   * Include the URLs to the views that are effected by the PR. For example, if the PR has some improvements    in the clients page, have the URL information as: https://demo.openmf.org/newbeta/#/clients
+
+5. Please ensure that the code you write is well-tested.
+
+  _Wait for your PR to get reviewed till then you can start working on another issue_
 
 **Happy Contributing!**
 
