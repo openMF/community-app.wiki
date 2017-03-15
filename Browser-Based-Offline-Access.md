@@ -20,3 +20,4 @@ We will be using service workers API and service workers toolbox for making it w
 * IndexedDB
 * Dexie.js (Wrapper for indexedDB)
 * sw-precache (may be )
+* Credential management API
