@@ -21,3 +21,10 @@ We will be using service workers API and service workers toolbox for making it w
 * Dexie.js (Wrapper for indexedDB)
 * sw-precache (may be )
 * Credential management API
+
+## Resources
+
+* [Service workers](https://developers.google.com/web/fundamentals/getting-started/primers/service-workers)
+* [Everything about Service workers](https://github.com/mbj36/awesome-service-workers)
+* [sw-toolbox](https://github.com/GoogleChrome/sw-toolbox)
+* [Dexie.Js](https://github.com/dfahlander/dexie.js)
