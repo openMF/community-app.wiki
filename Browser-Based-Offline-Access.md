@@ -33,4 +33,4 @@ We will be using service workers API and service workers toolbox for making it w
 
 * [Github repo](https://github.com/mbj36/community-app/tree/offline)
 
-You can contact to mohitbajo36@gmail.com for any queries
+You can contact mohitbajo36@gmail.com with any queries.
