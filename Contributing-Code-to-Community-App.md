@@ -4,7 +4,9 @@ Thanks for your interest in contributing to the community app. This page explain
 
 ## Getting in Touch with the Team
 
-The primary chat channel that the team uses is [Gitter](https://gitter.im/openMF/community-app). Feel free to hang out there! (You might also consider ['pinning'](https://9to5google.com/2018/06/15/how-to-pin-tab-google-chrome-android-basics/) the tab in your browser, so that it's easily accessible.)
+- [Gitter Chat Channel](https://gitter.im/openMF/community-app). Feel free to hang out here! 
+    * (You might also consider ['pinning'](https://9to5google.com/2018/06/15/how-to-pin-tab-google-chrome-android-basics/) the tab in your browser, so that it's easily accessible. 
+- [Developer Mailing List](https://lists.sourceforge.net/lists/listinfo/mifos-developer)
 
 ## Finding Something to Do
 
