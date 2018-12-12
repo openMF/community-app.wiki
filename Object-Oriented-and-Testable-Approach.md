@@ -1,4 +1,4 @@
-For example, consider use cases around the application user.
+Consider use cases around the application user.
 
 #### Requirements:
 * List all users
@@ -7,9 +7,9 @@ For example, consider use cases around the application user.
 * Create a new user
 * Modify or delete a user
 
-Now, we need to come up with a data structure for the user with built-in methods to fit the above use cases.
+Now, we need to come up with a data structure for users with built-in methods to fit the above use cases.
 
-For example user model for edit purpose looks like below
+#### Editing User Model:
 ```
 {
  "username":"patrix",
@@ -23,8 +23,7 @@ For example user model for edit purpose looks like below
           {"Rolename":"LoanOfficer","RoleId":3}
 }
 ```
-but while submitting the same data to server, need to strip unwanted data. 
-For example
+#### Submitting User Model (Strips Unwanted Data):
 ```
 {
  "username":"patrix",
@@ -38,6 +37,6 @@ For example
 ```
 ![For View](https://lh3.googleusercontent.com/-CBbdQZDreHw/Un4WsC5cfaI/AAAAAAAAGe0/pZNBnzJowwE/w759-h569-no/Slide1.JPG)
 
-![For edit](https://lh3.googleusercontent.com/-oU0IhXuU9cI/Un4WsITQtgI/AAAAAAAAGe4/Ub14-_1mcyM/w759-h569-no/Slide2.JPG)
+![For Edit](https://lh3.googleusercontent.com/-oU0IhXuU9cI/Un4WsITQtgI/AAAAAAAAGe4/Ub14-_1mcyM/w759-h569-no/Slide2.JPG)
 
-![For submit](https://lh3.googleusercontent.com/-edGfsJdCJMA/Un4WsNCEenI/AAAAAAAAGew/CXM3qQi9VmQ/w759-h569-no/Slide3.JPG)
+![For Submit](https://lh3.googleusercontent.com/-edGfsJdCJMA/Un4WsNCEenI/AAAAAAAAGew/CXM3qQi9VmQ/w759-h569-no/Slide3.JPG)
