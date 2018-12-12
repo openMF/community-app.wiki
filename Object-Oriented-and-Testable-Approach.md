@@ -36,11 +36,11 @@ Now, we need to come up with a data structure for users with built-in methods to
 
 ```
 
-## For View
+## For View:
 ![For View](https://lh3.googleusercontent.com/-CBbdQZDreHw/Un4WsC5cfaI/AAAAAAAAGe0/pZNBnzJowwE/w759-h569-no/Slide1.JPG)
 
-## For Edit
+## For Edit:
 ![For Edit](https://lh3.googleusercontent.com/-oU0IhXuU9cI/Un4WsITQtgI/AAAAAAAAGe4/Ub14-_1mcyM/w759-h569-no/Slide2.JPG)
 
-## For Submit
+## For Submit:
 ![For Submit](https://lh3.googleusercontent.com/-edGfsJdCJMA/Un4WsNCEenI/AAAAAAAAGew/CXM3qQi9VmQ/w759-h569-no/Slide3.JPG)
