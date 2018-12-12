@@ -48,11 +48,9 @@ For "Headline style" capitalization:
 
 For sentence-style capitalization:
 =========================
-*     Always capitalize the first word of a new sentence.
+ *    Always capitalize the first word of a new sentence.
  *    Don't capitalize the word following a colon unless the word is a proper noun, or the text following the colon is a complete sentence.
  *    Don't capitalize the word following an em-dash unless it is a proper noun, even if the text following the dash is a complete sentence.
  *    Always capitalize the first word of a new sentence following any end punctuation. Rewrite sentences that start with a case-sensitive lowercase word.
 
-took above definitions from http://msdn.microsoft.com/en-us/library/windows/desktop/aa511441.aspx#titleCaps
-
-
+Adapted above definitions from [http://msdn.microsoft.com/en-us/library/windows/desktop/aa511441.aspx#titleCaps](http://msdn.microsoft.com/en-us/library/windows/desktop/aa511441.aspx#titleCaps).
