@@ -46,7 +46,7 @@ For "Headline style" capitalization:
    *  Capitalize only the first word of each column heading.
 
 
-For sentence-style capitalization:
+For "Sentence style" capitalization:
 =========================
  *    Always capitalize the first word of a new sentence.
  *    Don't capitalize the word following a colon unless the word is a proper noun, or the text following the colon is a complete sentence.
