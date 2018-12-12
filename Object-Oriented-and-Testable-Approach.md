@@ -1,12 +1,13 @@
-For example consider use cases around the application user.
+For example, consider use cases around the application user.
 
-Requirements are 
-* Able to list down all the user and able to search.
-* View complete profile of user
-* Create new user.
-* Modify or delete user.
+#### Requirements:
+* List all users
+* Search users
+* View complete profile of a user
+* Create a new user
+* Modify or delete a user
 
-Now need to come with data structure for user with built-in methods to fit above use cases.
+Now, we need to come up with a data structure for the user with built-in methods to fit the above use cases.
 
 For example user model for edit purpose looks like below
 ```
