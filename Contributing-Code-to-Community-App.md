@@ -1,6 +1,6 @@
 _These instructions are for developers and designers who'd like to contribute code or design to the Community App._
 
-Thanks for your interest in contributing to the community app. This page explains how to get set up the app, how to find something to work on, and how to make a code change. If you run into any problems or bugs with the app along the way, please file an [issue](https://github.com/openMF/community-app/issues) on our issue tracker, or get help by posting to the [developers' mailing list](https://lists.sourceforge.net/lists/listinfo/mifos-developer).
+Thanks for your interest in contributing to the community app. This page explains how to get set up the app, how to find something to work on, and how to make a code change. If you run into any problems or bugs with the app along the way, please file an [issue](https://github.com/openMF/community-app/issues) on our issue tracker, or contacting us (see below).
 
 ## Getting in Touch with the Team
 
@@ -22,38 +22,28 @@ Our central development branch is `develop`, which should be clean and ready for
 
 2. **Start from an updated develop branch and create your new branch** The steps are below.**
  
-`git fetch upstream`
+        `git fetch upstream`
 
-`git checkout develop`
+        `git checkout develop`
 
-`git merge upstream/develop`
+        `git merge upstream/develop`
 
 `git checkout -b your-branch-name` 
 
 3. **Make commits to your issue branch.** Each commit should be self-contained and have a descriptive commit message that helps other developers understand why the changes were made.
 
-      * If you are sending a PR then it should notify which issue you are sLike thising like `BranchName: Fix #issueno - description` 
+      * If you are sending a PR then it should notify which issue you are sLike thising like `BranchName: Fix #IssueNo - Description` 
 
-        For example `Reskin: Fix#1234 - Issue Description`
+      * Example: `Reskin: Fix #1234 - Enhanced Feature`
 
-4.  
+4.  **Include pictures and proper documentation of your changes in the PR.**
 
-   * If the PR is for solving some Issue related to UI, post 2 pictures, first picture containing the earlier          UI and the second picture containing the updated UI.
+      * If the PR is for solving some Issue related to UI, post 2 pictures, first picture containing the earlier UI and the second picture containing the updated UI.
 
-   * Include the URLs to the views that are effected by the PR. For example, if the PR has some improvements    in the clients page, have the URL information as: https://demo.openmf.org/newbeta/#/clients
+      * Include the URLs to the views that are affected by the PR. For example, if the PR has some improvements on the clients page, have the URL information as: [https://demo.openmf.org/newbeta/#/clients](https://demo.openmf.org/newbeta/#/clients).
 
 5. Please ensure that the code you write is well-tested.
 
-  _Wait for your PR to get reviewed till then you can start working on another issue_
+      * Wait for your PR to get reviewed and make necessary changes if requested. Till then, you can start working on another issue.
 
 **Happy Contributing!**
-
-## Communication Channels
-
-### Mailing lists
-
-We have several mailing lists in the form of Google groups that you can join:
-
-* [Mifos-Developer](https://lists.sourceforge.net/lists/listinfo/mifos-developer)
-
-* [Chat room](https://gitter.im/openMF/mifos)
