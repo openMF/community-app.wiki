@@ -1,5 +1,7 @@
 # Mifos Community-App Wiki
-Welcome to the community-app wiki. Here, you will find everything you need as a developer to this repository.
+
+## New Developers
+Welcome to the community-app wiki. You will find everything you need here in this wiki to be a developer for this repository.
 
 ## Table of Contents
 - [Browser Based Offline Access](https://github.com/openMF/community-app/wiki/Browser-Based-Offline-Access)
