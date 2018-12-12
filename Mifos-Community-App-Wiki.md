@@ -1,5 +1,3 @@
-# Mifos Community-App Wiki
-
 ## New Developers
 Welcome to the community-app wiki. You will find everything you need here in this wiki to be a developer for this repository.
 
