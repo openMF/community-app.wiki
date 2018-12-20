@@ -7,3 +7,8 @@ Welcome to the community-app wiki. You will find everything you need here in thi
 - [Modeling Data and State](https://github.com/openMF/community-app/wiki/Modeling-Data-and-State)
 - [Object Oriented and Testable Approach](https://github.com/openMF/community-app/wiki/Object-Oriented-and-testable-approach)
 - [User Interface Guidelines: Capitalization](https://github.com/openMF/community-app/wiki/User-Interface-Guidelines:-Capitalization)
+
+## Documentation
+If you are looking to understand user workflows as a developer, look through the [Mifos User Wiki](https://mifosforge.jira.com/wiki/spaces/docs/pages/52035622/User+Manual) on Jira.
+
+Mifos's API is [here](https://demo.openmf.org/api-docs/apiLive.htm).
